@@ -1,0 +1,6 @@
+{
+  "name": "FraudGuard AI",
+  "description": "Enterprise AI-based financial fraud detection, transaction monitoring, and risk management system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
